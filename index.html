@@ -210,6 +210,21 @@
     .section h2 { background-size: 100% 100%; transition: none; }
     #net { display: none; }
   }
+
+  /* ---------- logos ---------- */
+  .link img.logo {
+    position: absolute;
+    left: 0.9rem;
+    width: 2.1rem;
+    height: 2.1rem;
+    border-radius: 0.55rem;
+    object-fit: contain;
+  }
+  .link img.logo.dsc { width: 2.9rem; height: 2.9rem; left: 0.55rem; }
+  .job .co { display: flex; align-items: center; gap: 0.65rem; }
+  .job .co img.tile { width: 1.75rem; height: 1.75rem; border-radius: 0.45rem; object-fit: cover; }
+  .job .co img.wordmark { height: 1.15rem; width: auto; display: block; }
+  .job { align-items: center; }
 </style>
 </head>
 <body>
@@ -239,11 +254,11 @@
     <h2 id="s-build">What I'm building</h2>
     <div class="links">
       <a class="link" href="https://soroby.tech/en">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="1.8"/><circle cx="14" cy="12" r="1.8"/><circle cx="10" cy="18" r="1.8"/></svg>
+        <img class="logo" src="soroby.svg" alt="">
         <span>Soroby<small>Mental math app for kids</small></span>
       </a>
       <a class="link" href="https://www.linkedin.com/company/data-science-club-ai/">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16.5" cy="9.5" r="2.5"/><path d="M2.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5M14 14.5c3.5-.5 7 1 7 4.5"/></svg>
+        <img class="logo dsc" src="dsc.svg" alt="">
         <span>Data Science Club<small>AI community, 140+ members</small></span>
       </a>
     </div>
@@ -253,9 +268,9 @@
     <h2 id="s-work">Work experience</h2>
     <div class="links">
       <div class="card">
-        <div class="job"><strong>Stellantis</strong><span>AI Engineer</span></div>
-        <div class="job"><strong>iFrame AI</strong><span>ML research</span></div>
-        <div class="job"><strong>SoftServe</strong><span>ML Applied Scientist</span></div>
+        <div class="job"><strong class="co"><img class="wordmark" src="stellantis.png" alt="Stellantis"></strong><span>AI Engineer</span></div>
+        <div class="job"><strong class="co">iFrame AI</strong><span>ML research</span></div>
+        <div class="job"><strong class="co"><img class="tile" src="softserve.jpg" alt="">SoftServe</strong><span>ML Applied Scientist</span></div>
       </div>
       <a class="link" href="cv.pdf">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
@@ -271,7 +286,7 @@
   <section class="section" aria-labelledby="s-contacts">
     <h2 id="s-contacts">Contacts</h2>
     <div class="links">
-      <a class="link" href="contact.vcf" download="Liliana-Mirchuk.vcf">
+      <a class="link" href="contact.vcf">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 20c0-3.3 3.1-6 7-6s7 2.7 7 6M19 8v6M16 11h6"/></svg>
         <span>Save my contact<small>Adds me to your phone in one tap</small></span>
       </a>
